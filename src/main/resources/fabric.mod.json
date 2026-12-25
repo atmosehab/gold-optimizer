@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "goldoptimizer",
+  "version": "1.0.0",
+  "name": "Gold Optimizer",
+  "description": "Made by goldmenace. Per-item dropped size and inventory kits.",
+  "authors": ["goldmenace"],
+  "icon": "assets/goldoptimizer/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.goldmenace.goldoptimizer.GoldOptimizer"],
+    "modmenu": ["com.goldmenace.goldoptimizer.ModMenuHook"]
+  },
+  "mixins": ["goldoptimizer.mixins.json"],
+  "depends": { "fabricloader": ">=0.16.0", "fabric-api": "*", "minecraft": "1.21.11" },
+  "suggests": { "modmenu": "*" }
+}

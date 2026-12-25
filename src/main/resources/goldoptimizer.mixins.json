@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.goldmenace.goldoptimizer.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["ItemStateMixin", "ItemRendererMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
